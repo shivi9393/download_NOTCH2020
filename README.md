@@ -18,3 +18,8 @@ Installation
 
 Requirements
 macOS 13 Ventura or later
+
+
+🌐 Website: https://notch2020.in  
+or Directly download from here
+📥 Download: [Notch2020_v2.dmg](https://github.com/shivi9393/download_NOTCH2020/releases)
